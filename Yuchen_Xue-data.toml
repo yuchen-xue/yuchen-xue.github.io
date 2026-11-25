@@ -10,10 +10,10 @@ profile_picture_cv = "profile-picture-CV.jpg"
 profile_picture_portfolio = "profile-picture-portfolio.jpg"
 
 [header.contact]
-residence = "Rostock, Germany"
-email = "sean962081468@gmail.com"
+residence = "La Rochelle, France"
+email = "yuchen.xue@univ-lr.fr"
 # Use your own phone number
-phone = "+49-1234-5678"
+phone = "+33-1234-5678"
 
 [[header.social_networks]]
 url = "https://linkedin.com/in/sean-yuchen-xue"
@@ -36,6 +36,22 @@ display_text = "Yuchen-Xue-6"
 fa_icon = "researchgate"
 
 [sections]
+[[sections.work_experience]]
+company = "L3i Labroratory of La Rochelle University"
+company_url = "https://l3i.univ-larochelle.fr/"
+position = "PhD candidate"
+location = "La Rochelle (France)"
+start_date = "2025-11"
+end_date = "2029-01"
+summary = "This is a joint research program between La Rochelle University in France and University of Science and Technology of Hanoi in Vietnam. It's under the framework EU-DOCS for SmUCS and it's co-founded by EU-CONNEXUS MSCA COFUND and ExcelLR projects. My research topic is the large-scale monitoring of marine species using video analytics and artificial intelligence algorithms. Our goal is to develop a cost-effective solution that can be used to assess the impact of human activities and climate change on marine ecosystems by analysing videos."
+highlights = [
+    "A well-developed solution for the detection and the re-identification (Re-ID) problem of fish in open water environments (in progress).",
+    "An open-source dataset for the problems described above (in progress).",
+]
+images = [
+    {img_path = "portfolio_media/EU_DOCS-example-underwater-image-640x360.jpg", caption = "Example underwater image from a video"},
+]
+
 [[sections.work_experience]]
 company = "Fraunhofer IFF"
 company_url = "https://www.iff.fraunhofer.de"
@@ -73,10 +89,20 @@ highlights = [
 ]
 
 [[sections.education]]
+institution = "La Rochelle University"
+url = "https://www.univ-lr.fr/"
+study_program = "'EU-DOCS for SmUCS' -- a Doctoral program under the framework of the EU-COFUND Marie Sklodowska-Curie Actions"
+start_date = "2025-11"
+end_date = "2029-01"
+location = "La Rochelle (France)"
+highlights = ["Topic: Detection and re-identification of marine species using video analytics and artificial intelligence algorithms"]
+
+[[sections.education]]
 institution = "University of Rostock"
 url = "https://www.uni-rostock.de"
 study_program = "Master's program of Computational Electrical Engineering"
 start_date = "2021-10"
+end_date = "2025-09"
 location = "Rostock (Germany)"
 highlights = ["Topics: Computational methods, Image processing"]
 
@@ -138,6 +164,10 @@ details = "CERF C1 Level. Issued by Sprachzentrum der Universtität Rostock on 1
 [[sections.language_skills]]
 label = "Chinese - Native speaker (C2)"
 details = "Native Mandarin speaker"
+
+[[sections.language_skills]]
+label = "French - Beginner"
+details = "Currently learning French at the A1 level."
 
 [[sections.technical_projects."deep_learning_computer_vision"]]
 title = "Master Thesis: \"Survey on Facial Recognition Models Using Deep Learning Technologies\""
